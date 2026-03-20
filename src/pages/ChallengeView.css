@@ -1,0 +1,228 @@
+.challenge-view__skip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: var(--bg);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: background 0.15s;
+}
+
+.challenge-view__skip:hover {
+  background: var(--border);
+}
+
+.challenge-view__content {
+  padding-top: 8px;
+}
+
+.challenge-view__badge-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.challenge-view__difficulty {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.challenge-view__xp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: var(--green-bg);
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.challenge-view__title {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.challenge-view__description {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.challenge-view__domain {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(108, 92, 231, 0.06);
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+}
+
+.challenge-view__domain-icon {
+  font-size: 18px;
+}
+
+.challenge-view__domain-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.challenge-view__sections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.challenge-view__section {
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+}
+
+.challenge-view__section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.challenge-view__section-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.challenge-view__section--meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 18px;
+}
+
+.challenge-view__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.challenge-view__cta-area {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.challenge-view__complete-btn {
+  width: 100%;
+  padding: 18px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.challenge-view__complete-btn:hover {
+  box-shadow: 0 4px 25px rgba(108, 92, 231, 0.35);
+}
+
+.challenge-view__complete-btn:active {
+  transform: scale(0.98);
+}
+
+.challenge-view__cta-hint {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.challenge-view__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  gap: 16px;
+}
+
+.challenge-view__empty p {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.challenge-view__btn {
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Locked / Paywall states */
+.challenge-view__locked-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.08), rgba(0, 206, 201, 0.08));
+  border: 1px solid rgba(108, 92, 231, 0.15);
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background 0.15s;
+}
+
+.challenge-view__locked-banner:hover {
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.12), rgba(0, 206, 201, 0.12));
+}
+
+.challenge-view__plan-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: var(--orange-bg);
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.challenge-view__sections--blurred {
+  filter: blur(3px);
+  opacity: 0.5;
+  pointer-events: none;
+  user-select: none;
+}
+
+.challenge-view__complete-btn--locked {
+  background: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
